@@ -1,0 +1,74 @@
+# ENADE 2017 - Questões 26 e 27
+
+Implementação em Python utilizando OpenGL (GLUT) das questões 26 e 27 do ENADE 2017 de Ciência da Computação.
+
+## Descrição
+
+Esse repositorio contem duas implementações simples desenvolvidas como parte de um trabalho acadêmico sobre Computação Grafica e Processamento de Imagens.
+
+### Questão 26 – Filtro da Mediana
+
+Demonstra a aplicação do filtro da mediana para reduzir o ruído do tipo sal e pimenta em uma imagem simples gerada pelo próprio programa.
+
+### Questão 27 – Flat Shading x Smooth Shading
+
+Apresenta uma comparação visual entre os modos de sombreamento Flat Shading e Smooth Shading utilizando OpenGL.
+
+> Observação: o OpenGL/GLUT classico nao implementa Phong Shading sem shaders GLSL. Portanto, foi utilizada a comparação entre Flat e Smooth Shading como demonstração visual dos conceitos apresentados na questão.
+
+---
+
+## Estrutura do projeto
+
+```
+.
+├── questao_26_filtro_mediana.py
+├── questao_27_sombreamento.py
+└── README.md
+```
+
+---
+
+## Requisitos
+
+- Python 3.10+
+- NumPy
+- PyOpenGL
+- PyOpenGL_accelerate
+
+Instalação:
+
+```bash
+pip install numpy PyOpenGL PyOpenGL_accelerate
+```
+
+---
+
+## Como executar
+
+### Questão 26
+
+```bash
+python questao_26_filtro_mediana.py
+```
+
+### Questão 27
+
+```bash
+python questao_27_sombreamento.py
+```
+
+---
+
+## Tecnologias utilizadas
+
+- Python
+- OpenGL
+- GLUT
+- NumPy
+
+---
+
+## Autor
+
+Desenvolvido para a disciplina de Computação Gráfica / Processamento de Imagens utilizando questões do ENADE 2017.
